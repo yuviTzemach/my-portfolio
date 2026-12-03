@@ -7,7 +7,7 @@ export const profile = {
   linkedin: 'https://linkedin.com/in/yuval-tzemach',
   resumeFile: `${import.meta.env.BASE_URL}Yuval-Tzemach-Resume.pdf`,
   summary:
-    'Software Engineer with 3 years of experience specializing in modern frontend architectures, such as React and TypeScript, backed by robust backend capabilities. Highly skilled in crafting intuitive, high-performance user interfaces and managing complex state, supported by a solid foundation in building RESTful APIs and data services with Node.js, Express, Python, and MongoDB.',
+    'Software Engineer with 3+ years of experience specializing in modern frontend architectures, such as React and TypeScript, backed by robust backend capabilities. Highly skilled in crafting intuitive, high-performance user interfaces and managing complex state, supported by a solid foundation in building RESTful APIs and data services with Node.js, Express, Python, and MongoDB.',
 } as const
 
 export const coreStack = [
@@ -40,9 +40,10 @@ export const skillCategories: SkillCategory[] = [
       'Node.js',
       'Express',
       'MongoDB',
+      'RabbitMQ',
       'REST APIs',
       'WebSockets',
-      'Object-Oriented Programming',
+      'Real-Time Data Streaming',
     ],
   },
   {
